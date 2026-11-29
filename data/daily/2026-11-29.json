@@ -1,0 +1,33 @@
+{
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T11:51:23.060759+09:00",
+  "count": 2,
+  "articles": [
+    {
+      "title": "브이엠에스 솔루션스, AI·디지털 트윈 기반 생산계획 최적화 기술 공개",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=217868",
+      "summary_raw": "브이엠에스 솔루션스는 오는 12월2~4일 서울 코엑스에서 열리는 'AI x 소프트웨이브 2026'에 참가해 공급망 계획 솔루션 '모차르트(MOZART)'를 선보인다고 밝혔다.모차르트는 제조 현장의 설비, 공정, 자재, 납기 등 다양한 제약조건을 반영해 공급 및 생산계획을 수립하는 솔루션이다. 수요 변화나 생산 현장의 돌발 상황에 맞춰 계획을 조정할 수 있다. AI 기반 수요예측 및 최적화 기능도 제공한다. 대형언어모델(LLM) 기반 AI 에이전트를 접목해 자연어 질의만으로 데이터를 조회·분석하고, 납기 지연 원인을 파악하거나 대안",
+      "source": "AI타임스",
+      "lang": "ko",
+      "region": "domestic",
+      "published_at": "2026-11-27T22:25:00+09:00",
+      "score": 4,
+      "category": "데이터분석+AI",
+      "summary_ko": "AI 기반의 공급망 계획 최적화 기술이 데이터 조회 및 분석에 도움이 될 수 있으며, 분석가는 자연어 질의를 통해 필요한 정보를 쉽게 탐색할 수 있다.",
+      "reason": "데이터 분석가가 AI를 활용해 실질적으로 분석 업무를 개선할 수 있는 사례이다."
+    },
+    {
+      "title": "Blending Unsupervised Clustering Tasks with Scikit-LLM",
+      "link": "https://www.kdnuggets.com/blending-unsupervised-clustering-tasks-with-scikit-llm",
+      "summary_raw": "A two-stage pipeline for document clustering and LLM-driven topic discovery, aided by Scikit-LLM's summarization tools.",
+      "source": "KDnuggets",
+      "lang": "en",
+      "region": "international",
+      "published_at": "2026-11-28T00:00:00+09:00",
+      "score": 4,
+      "category": "LLM응용",
+      "summary_ko": "문서 클러스터링과 LLM을 통한 주제 발견을 위한 두 단계의 파이프라인 소개는 데이터 분석가들이 활용할 수 있는 유용한 도구입니다.",
+      "reason": "문서 클러스터링에 AI를 적용한 실제적인 방법으로 데이터 분석가에게 도움이 될 수 있습니다."
+    }
+  ]
+}
