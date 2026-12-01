@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T19:25:36.306782+09:00",
+  "count": 3,
+  "articles": [
+    {
+      "title": "아마존, AI 에이전트 기반 사무용 도구 공개...MS·구글에 도전",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=217972",
+      "summary_raw": "아마존이 AI 에이전트와 사람이 함께 작업할 수 있는 문서·스프레드시트·프레젠테이션 도구를 공개했다. 마이크로소프트(MS)와 구글이 주도해 온 사무용 소프트웨어 시장에 에이전트 중심의 새로운 업무 환경으로 도전장을 내민 것이다.아마존웹서비스(AWS)는 30일(현지시간) 미국 라스베이거스에서 열린 연례 개발자 행사 '리인벤트(re:Invent)'에서 AI 업무 플랫폼 '퀵(Quick)'의 주요 업데이트를 발표했다.새롭게 선보인 제품은 문서 작성 도구 '퀵 독스(Quick Docs)', 스프레드시트 '퀵 시트(Quick Sheets)'",
+      "source": "AI타임스",
+      "lang": "ko",
+      "region": "domestic",
+      "published_at": "2026-12-01T22:18:05+09:00",
+      "score": 4,
+      "category": "AI도구활용",
+      "summary_ko": "아마존의 AI 도구는 문서 작성 및 스프레드시트 관리에 활용 가능하며, 데이터 분석가들이 효율적인 업무 환경 조성에 기여할 수 있음.",
+      "reason": "AI 에이전트와 함께 작업하는 도구들로, 데이터 분석가의 워크플로우 개선에 실질적인 활용이 가능함."
+    },
+    {
+      "title": "한국딥러닝, 모듈형 문서 AI 통합 플랫폼 '딥 허브' 출시",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=217966",
+      "summary_raw": "한국딥러닝(대표 김지현)은 자체 문서 AI 솔루션을 블록처럼 조합해 활용할 수 있는 통합 플랫폼 '딥 허브(DEEP Hub)'를 출시했다고 1일 밝혔다.딥 허브는 ▲딥 에이전트 ▲딥 OCR ▲딥 파서 ▲딥 옵스(Ops) 등 기존 솔루션을 선택·조합해 사용하는 플랫폼이다. 비전언어모델(VLM) 기반 문서 인식과 문서 구조화·검색증강생성(RAG)·문서 대조·업무 판단 등 기능을 목적에 맞게 골라 쓸 수 있다.기업은 문서 인식부터 검증·판단·시스템 연계까지 하나의 흐름으로 자동화하고, 업무가 추가되거나 규정이 변경돼도 처리 기준과 설정을",
+      "source": "AI타임스",
+      "lang": "ko",
+      "region": "domestic",
+      "published_at": "2026-12-01T20:26:46+09:00",
+      "score": 4,
+      "category": "데이터분석+AI",
+      "summary_ko": "모듈형 문서 AI 플랫폼은 업무 자동화를 지원하며, 데이터 분석 프로젝트에서의 효율적인 문서 관리에 기여할 수 있음.",
+      "reason": "문서 분석 및 자동화에 적용하여 분석가의 업무 효율성을 증가시킬 수 있는 사례."
+    },
+    {
+      "title": "5 Useful Python Scripts for Building Your First AI Agent",
+      "link": "https://www.kdnuggets.com/5-useful-python-scripts-for-building-your-first-ai-agent",
+      "summary_raw": "Learn to build your first AI agent with 5 practical Python scripts covering tool use, planning, memory, error recovery, and safety.",
+      "source": "KDnuggets",
+      "lang": "en",
+      "region": "international",
+      "published_at": "2026-11-30T22:00:00+09:00",
+      "score": 4,
+      "category": "AI도구활용",
+      "summary_ko": "5개의 유용한 파이썬 스크립트를 통해 AI 에이전트를 구축하는 방법을 다룬다.",
+      "reason": "실제로 데이터 분석가가 사용할 수 있는 AI 도구에 대한 설명"
+    }
+  ]
+}
