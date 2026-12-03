@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T06:21:31.339556+09:00",
+  "count": 1,
+  "articles": [
+    {
+      "title": "Meet Laya: A Fast, Open-Source TypeSafe Jev Alternative That Runs Without a GPU",
+      "link": "https://www.kdnuggets.com/meet-laya-a-fast-open-source-typesafe-jev-alternative-that-runs-without-a-gpu",
+      "summary_raw": "Learn how to run lightweight AI decision models locally using Python, classify requests, generate structured predictions, and build fast AI applications without a GPU.",
+      "source": "KDnuggets",
+      "lang": "en",
+      "region": "international",
+      "published_at": "2026-12-04T00:00:00+09:00",
+      "score": 4,
+      "category": "AI도구활용",
+      "summary_ko": "Laya라는 오픈 소스 AI 모델을 통해 빠르게 의사 결정을 내릴 수 있는 방법을 설명합니다. 분석가들이 Python을 활용하여 데이터 예측 및 분류 작업을 할 수 있는 기회를 제공합니다.",
+      "reason": "분석가들이 실무에서 활용할 수 있는 도구에 대한 유용한 정보입니다."
+    }
+  ]
+}
