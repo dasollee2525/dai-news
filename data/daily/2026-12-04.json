@@ -1,20 +1,20 @@
 {
   "date": "2026-12-04",
-  "generated_at": "2026-12-04T06:21:31.339556+09:00",
+  "generated_at": "2026-12-04T19:56:55.631412+09:00",
   "count": 1,
   "articles": [
     {
-      "title": "Meet Laya: A Fast, Open-Source TypeSafe Jev Alternative That Runs Without a GPU",
-      "link": "https://www.kdnuggets.com/meet-laya-a-fast-open-source-typesafe-jev-alternative-that-runs-without-a-gpu",
-      "summary_raw": "Learn how to run lightweight AI decision models locally using Python, classify requests, generate structured predictions, and build fast AI applications without a GPU.",
+      "title": "10 GitHub Repositories to Master SQL for Data Science",
+      "link": "https://www.kdnuggets.com/10-github-repositories-to-master-sql-for-data-science",
+      "summary_raw": "Ten free GitHub repositories, arranged as a learning path, that take you from SQL interview practice and realistic sample data to window functions, query performance tuning, and production analytics with dbt.",
       "source": "KDnuggets",
       "lang": "en",
       "region": "international",
-      "published_at": "2026-12-04T00:00:00+09:00",
+      "published_at": "2026-12-02T22:00:00+09:00",
       "score": 4,
       "category": "AI도구활용",
-      "summary_ko": "Laya라는 오픈 소스 AI 모델을 통해 빠르게 의사 결정을 내릴 수 있는 방법을 설명합니다. 분석가들이 Python을 활용하여 데이터 예측 및 분류 작업을 할 수 있는 기회를 제공합니다.",
-      "reason": "분석가들이 실무에서 활용할 수 있는 도구에 대한 유용한 정보입니다."
+      "summary_ko": "SQL 학습을 위한 다양한 GitHub 저장소를 제시하여 데이터 분석가는 실무에 쉽게 적용할 수 있다.",
+      "reason": "데이터 분석가에게 유용한 SQL 학습 자료 제공"
     }
   ]
 }
