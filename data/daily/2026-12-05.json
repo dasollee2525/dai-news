@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T12:21:49.602277+09:00",
+  "count": 2,
+  "articles": [
+    {
+      "title": "Build a PDF Chatbot for Your Website with Gradio and Hugging Face ZeroGPU",
+      "link": "https://towardsdatascience.com/build-a-pdf-chatbot-for-your-website-with-gradio-and-hugging-face-zerogpu/",
+      "summary_raw": "<p>Retrieval-augmented generation with MiniLM embeddings and no vector database answers visitor questions about hours and services from a business PDF.</p>\n<p>The post <a href=\"https://towardsdatascience.com/build-a-pdf-chatbot-for-your-website-with-gradio-and-hugging-face-zerogpu/\">Build a PDF Chatbot for Your Website with Gradio and Hugging Face ZeroGPU</a> appeared first on <a href=\"https://towardsdatascience.com\">Towards Data Science</a>.</p>",
+      "source": "Towards Data Science",
+      "lang": "en",
+      "region": "international",
+      "published_at": "2026-12-04T23:00:00+09:00",
+      "score": 4,
+      "category": "LLM응용",
+      "summary_ko": "PDF 챗봇 구축 방법에 대한 튜토리얼로, 데이터 분석가가 실제로 사용 가능한 기법이 포함됨.",
+      "reason": "데이터 분석 업무에 활용할 수 있는 구체적인 AI 활용 방법 제시."
+    },
+    {
+      "title": "5 Useful Python Scripts to Automate Your Local LLM Workflows with Ollama",
+      "link": "https://www.kdnuggets.com/5-useful-python-scripts-to-automate-your-local-llm-workflows",
+      "summary_raw": "Five small, dependency-free Python scripts for a local Ollama setup that pack notes, resume prompt batches, validate extracted records, search notes, and smoke-test model changes, each leaving a file you can inspect.",
+      "source": "KDnuggets",
+      "lang": "en",
+      "region": "international",
+      "published_at": "2026-12-04T22:00:00+09:00",
+      "score": 4,
+      "category": "LLM응용",
+      "summary_ko": "Ollama를 활용하여 데이터 분석 업무에서 LLM 워크플로우를 자동화하는 방법을 제시하고 있다.",
+      "reason": "자동화된 스크립트를 통해 데이터 분석가들이 실무에서 바로 활용할 수 있는 정보 제공."
+    }
+  ]
+}
