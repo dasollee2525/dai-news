@@ -178,10 +178,10 @@
     <aside class="sidebar">
     <div class="sidebar-section">
       <div class="sidebar-title">카테고리</div>
-      <button class="filter-btn cat-btn active" onclick="setCategory('all', this)"><span class="dot" style="background:#6366f1"></span>전체 <span class="count">9</span></button>
+      <button class="filter-btn cat-btn active" onclick="setCategory('all', this)"><span class="dot" style="background:#6366f1"></span>전체 <span class="count">7</span></button>
 <button class="filter-btn cat-btn" onclick="setCategory('AI도구활용', this)"><span class="dot" style="background:#6366f1"></span>AI도구활용 <span class="count">4</span></button>
-<button class="filter-btn cat-btn" onclick="setCategory('데이터분석+AI', this)"><span class="dot" style="background:#0ea5e9"></span>데이터분석+AI <span class="count">2</span></button>
-<button class="filter-btn cat-btn" onclick="setCategory('LLM응용', this)"><span class="dot" style="background:#8b5cf6"></span>LLM응용 <span class="count">3</span></button>
+<button class="filter-btn cat-btn" onclick="setCategory('데이터분석+AI', this)"><span class="dot" style="background:#0ea5e9"></span>데이터분석+AI <span class="count">1</span></button>
+<button class="filter-btn cat-btn" onclick="setCategory('LLM응용', this)"><span class="dot" style="background:#8b5cf6"></span>LLM응용 <span class="count">2</span></button>
 
     </div>
     <div class="sidebar-section">
@@ -196,14 +196,30 @@
       <a href="archive.html" style="display:flex;align-items:center;gap:8px;padding:8px 10px;color:#94a3b8;font-size:13px;text-decoration:none;border-radius:8px;transition:all 0.15s;" onmouseover="this.style.background='#0f172a';this.style.color='#e2e8f0'" onmouseout="this.style.background='';this.style.color='#94a3b8'">📂 전체 아카이브 →</a>
     </div></aside>
     <main>
-    <div class="date-section" data-date="2026-12-06">
-      <button class="date-toggle" data-date="2026-12-06" onclick="toggleDate('2026-12-06')">
-        <span class="date-label">📅 2026년 12월 06일</span>
+    <div class="date-section" data-date="2026-12-07">
+      <button class="date-toggle" data-date="2026-12-07" onclick="toggleDate('2026-12-07')">
+        <span class="date-label">📅 2026년 12월 07일</span>
         <span class="date-chip today">오늘</span>
         <span class="toggle-icon">▼</span>
       </button>
       <div class="date-divider"></div>
-      <div class="date-cards" id="cards-2026-12-06">
+      <div class="date-cards" id="cards-2026-12-07">
+        
+            <div class="empty-state">
+              <div class="icon">🔍</div>
+              <p>기준에 맞는 뉴스를 찾지 못했습니다.</p>
+            </div>
+      </div>
+    </div>
+
+    <div class="date-section" data-date="2026-12-06">
+      <button class="date-toggle collapsed" data-date="2026-12-06" onclick="toggleDate('2026-12-06')">
+        <span class="date-label">📅 2026년 12월 06일</span>
+        <span class="date-chip">0개 선별</span>
+        <span class="toggle-icon">▼</span>
+      </button>
+      <div class="date-divider"></div>
+      <div class="date-cards collapsed" id="cards-2026-12-06">
         
             <div class="empty-state">
               <div class="icon">🔍</div>
@@ -386,51 +402,6 @@
       <p class="summary">스노피 브라우저는 데이터 분석가들이 자연어 명령을 통해 웹에서 정보를 수집하고 분석 결과를 작성할 수 있는 도구로 유용하다. 이를 통해 데이터 분석 업무의 효율성을 크게 높일 수 있다.</p>
       <div class="card-footer">
         <a class="read-btn" href="https://www.aitimes.com/news/articleView.html?idxno=217924" target="_blank" rel="noopener">원문 보기 →</a>
-      </div>
-    </div>
-      </div>
-    </div>
-
-    <div class="date-section" data-date="2026-11-29">
-      <button class="date-toggle collapsed" data-date="2026-11-29" onclick="toggleDate('2026-11-29')">
-        <span class="date-label">📅 2026년 11월 29일</span>
-        <span class="date-chip">2개 선별</span>
-        <span class="toggle-icon">▼</span>
-      </button>
-      <div class="date-divider"></div>
-      <div class="date-cards collapsed" id="cards-2026-11-29">
-        
-    <div class="card" data-category="데이터분석+AI" data-score="4" data-date="2026-11-27T22:25:00">
-      <div class="card-header">
-        <div class="card-number">1</div>
-        <div class="card-title">브이엠에스 솔루션스, AI·디지털 트윈 기반 생산계획 최적화 기술 공개</div>
-      </div>
-      <span class="badge" style="background:#0ea5e9">📊 데이터분석+AI</span>
-      <div class="meta-row">
-        <span class="meta-chip">🇰🇷 <strong>AI타임스</strong></span>
-        <span class='meta-chip'>🗓 <strong>2026.11.27 22:25 KST</strong></span>
-        <span class="meta-chip">관련도 <strong>4점</strong></span>
-      </div>
-      <p class="summary">AI 기반의 공급망 계획 최적화 기술이 데이터 조회 및 분석에 도움이 될 수 있으며, 분석가는 자연어 질의를 통해 필요한 정보를 쉽게 탐색할 수 있다.</p>
-      <div class="card-footer">
-        <a class="read-btn" href="https://www.aitimes.com/news/articleView.html?idxno=217868" target="_blank" rel="noopener">원문 보기 →</a>
-      </div>
-    </div>
-
-    <div class="card" data-category="LLM응용" data-score="4" data-date="2026-11-28T00:00:00">
-      <div class="card-header">
-        <div class="card-number">2</div>
-        <div class="card-title">Blending Unsupervised Clustering Tasks with Scikit-LLM</div>
-      </div>
-      <span class="badge" style="background:#8b5cf6">🤖 LLM응용</span>
-      <div class="meta-row">
-        <span class="meta-chip">🌐 <strong>KDnuggets</strong></span>
-        <span class='meta-chip'>🗓 <strong>2026.11.28 00:00 KST</strong></span>
-        <span class="meta-chip">관련도 <strong>4점</strong></span>
-      </div>
-      <p class="summary">문서 클러스터링과 LLM을 통한 주제 발견을 위한 두 단계의 파이프라인 소개는 데이터 분석가들이 활용할 수 있는 유용한 도구입니다.</p>
-      <div class="card-footer">
-        <a class="read-btn" href="https://www.kdnuggets.com/blending-unsupervised-clustering-tasks-with-scikit-llm" target="_blank" rel="noopener">원문 보기 →</a>
       </div>
     </div>
       </div>
