@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T15:28:35.715508+09:00",
+  "count": 1,
+  "articles": [
+    {
+      "title": "5 Useful Python Scripts to Automate Your LLM Tool-Calling Workflow",
+      "link": "https://www.kdnuggets.com/5-useful-python-scripts-to-automate-your-llm-tool-calling-workflow",
+      "summary_raw": "Learn how Python can simplify LLM tool calling workflows, reduce manual schema maintenance, improve validation, and make tool integration across AI providers more reliable.",
+      "source": "KDnuggets",
+      "lang": "en",
+      "region": "international",
+      "published_at": "2026-12-08T22:00:00+09:00",
+      "score": 5,
+      "category": "생산성",
+      "summary_ko": "Python을 활용하여 LLM 도구 호출 작업을 자동화하는 방법을 설명하고 있어, 분석가들이 실무에 쉽게 적용할 수 있다.",
+      "reason": "데이터 분석 업무에서 AI 도구 사용을 효율적으로 개선하는 내용"
+    }
+  ]
+}

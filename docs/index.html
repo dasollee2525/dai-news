@@ -178,10 +178,10 @@
     <aside class="sidebar">
     <div class="sidebar-section">
       <div class="sidebar-title">카테고리</div>
-      <button class="filter-btn cat-btn active" onclick="setCategory('all', this)"><span class="dot" style="background:#6366f1"></span>전체 <span class="count">6</span></button>
-<button class="filter-btn cat-btn" onclick="setCategory('AI도구활용', this)"><span class="dot" style="background:#6366f1"></span>AI도구활용 <span class="count">3</span></button>
-<button class="filter-btn cat-btn" onclick="setCategory('데이터분석+AI', this)"><span class="dot" style="background:#0ea5e9"></span>데이터분석+AI <span class="count">1</span></button>
+      <button class="filter-btn cat-btn active" onclick="setCategory('all', this)"><span class="dot" style="background:#6366f1"></span>전체 <span class="count">4</span></button>
+<button class="filter-btn cat-btn" onclick="setCategory('AI도구활용', this)"><span class="dot" style="background:#6366f1"></span>AI도구활용 <span class="count">1</span></button>
 <button class="filter-btn cat-btn" onclick="setCategory('LLM응용', this)"><span class="dot" style="background:#8b5cf6"></span>LLM응용 <span class="count">2</span></button>
+<button class="filter-btn cat-btn" onclick="setCategory('생산성', this)"><span class="dot" style="background:#10b981"></span>생산성 <span class="count">1</span></button>
 
     </div>
     <div class="sidebar-section">
@@ -196,14 +196,42 @@
       <a href="archive.html" style="display:flex;align-items:center;gap:8px;padding:8px 10px;color:#94a3b8;font-size:13px;text-decoration:none;border-radius:8px;transition:all 0.15s;" onmouseover="this.style.background='#0f172a';this.style.color='#e2e8f0'" onmouseout="this.style.background='';this.style.color='#94a3b8'">📂 전체 아카이브 →</a>
     </div></aside>
     <main>
-    <div class="date-section" data-date="2026-12-08">
-      <button class="date-toggle" data-date="2026-12-08" onclick="toggleDate('2026-12-08')">
-        <span class="date-label">📅 2026년 12월 08일</span>
+    <div class="date-section" data-date="2026-12-09">
+      <button class="date-toggle" data-date="2026-12-09" onclick="toggleDate('2026-12-09')">
+        <span class="date-label">📅 2026년 12월 09일</span>
         <span class="date-chip today">오늘</span>
         <span class="toggle-icon">▼</span>
       </button>
       <div class="date-divider"></div>
-      <div class="date-cards" id="cards-2026-12-08">
+      <div class="date-cards" id="cards-2026-12-09">
+        
+    <div class="card" data-category="생산성" data-score="5" data-date="2026-12-08T22:00:00">
+      <div class="card-header">
+        <div class="card-number">1</div>
+        <div class="card-title">5 Useful Python Scripts to Automate Your LLM Tool-Calling Workflow</div>
+      </div>
+      <span class="badge" style="background:#10b981">⚡ 생산성</span>
+      <div class="meta-row">
+        <span class="meta-chip">🌐 <strong>KDnuggets</strong></span>
+        <span class='meta-chip'>🗓 <strong>2026.12.08 22:00 KST</strong></span>
+        <span class="meta-chip">관련도 <strong>5점</strong></span>
+      </div>
+      <p class="summary">Python을 활용하여 LLM 도구 호출 작업을 자동화하는 방법을 설명하고 있어, 분석가들이 실무에 쉽게 적용할 수 있다.</p>
+      <div class="card-footer">
+        <a class="read-btn" href="https://www.kdnuggets.com/5-useful-python-scripts-to-automate-your-llm-tool-calling-workflow" target="_blank" rel="noopener">원문 보기 →</a>
+      </div>
+    </div>
+      </div>
+    </div>
+
+    <div class="date-section" data-date="2026-12-08">
+      <button class="date-toggle collapsed" data-date="2026-12-08" onclick="toggleDate('2026-12-08')">
+        <span class="date-label">📅 2026년 12월 08일</span>
+        <span class="date-chip">0개 선별</span>
+        <span class="toggle-icon">▼</span>
+      </button>
+      <div class="date-divider"></div>
+      <div class="date-cards collapsed" id="cards-2026-12-08">
         
             <div class="empty-state">
               <div class="icon">🔍</div>
@@ -330,68 +358,6 @@
               <div class="icon">🔍</div>
               <p>기준에 맞는 뉴스를 찾지 못했습니다.</p>
             </div>
-      </div>
-    </div>
-
-    <div class="date-section" data-date="2026-12-01">
-      <button class="date-toggle collapsed" data-date="2026-12-01" onclick="toggleDate('2026-12-01')">
-        <span class="date-label">📅 2026년 12월 01일</span>
-        <span class="date-chip">3개 선별</span>
-        <span class="toggle-icon">▼</span>
-      </button>
-      <div class="date-divider"></div>
-      <div class="date-cards collapsed" id="cards-2026-12-01">
-        
-    <div class="card" data-category="AI도구활용" data-score="4" data-date="2026-12-01T22:18:05">
-      <div class="card-header">
-        <div class="card-number">1</div>
-        <div class="card-title">아마존, AI 에이전트 기반 사무용 도구 공개...MS·구글에 도전</div>
-      </div>
-      <span class="badge" style="background:#6366f1">🛠️ AI도구활용</span>
-      <div class="meta-row">
-        <span class="meta-chip">🇰🇷 <strong>AI타임스</strong></span>
-        <span class='meta-chip'>🗓 <strong>2026.12.01 22:18 KST</strong></span>
-        <span class="meta-chip">관련도 <strong>4점</strong></span>
-      </div>
-      <p class="summary">아마존의 AI 도구는 문서 작성 및 스프레드시트 관리에 활용 가능하며, 데이터 분석가들이 효율적인 업무 환경 조성에 기여할 수 있음.</p>
-      <div class="card-footer">
-        <a class="read-btn" href="https://www.aitimes.com/news/articleView.html?idxno=217972" target="_blank" rel="noopener">원문 보기 →</a>
-      </div>
-    </div>
-
-    <div class="card" data-category="데이터분석+AI" data-score="4" data-date="2026-12-01T20:26:46">
-      <div class="card-header">
-        <div class="card-number">2</div>
-        <div class="card-title">한국딥러닝, 모듈형 문서 AI 통합 플랫폼 '딥 허브' 출시</div>
-      </div>
-      <span class="badge" style="background:#0ea5e9">📊 데이터분석+AI</span>
-      <div class="meta-row">
-        <span class="meta-chip">🇰🇷 <strong>AI타임스</strong></span>
-        <span class='meta-chip'>🗓 <strong>2026.12.01 20:26 KST</strong></span>
-        <span class="meta-chip">관련도 <strong>4점</strong></span>
-      </div>
-      <p class="summary">모듈형 문서 AI 플랫폼은 업무 자동화를 지원하며, 데이터 분석 프로젝트에서의 효율적인 문서 관리에 기여할 수 있음.</p>
-      <div class="card-footer">
-        <a class="read-btn" href="https://www.aitimes.com/news/articleView.html?idxno=217966" target="_blank" rel="noopener">원문 보기 →</a>
-      </div>
-    </div>
-
-    <div class="card" data-category="AI도구활용" data-score="4" data-date="2026-11-30T22:00:00">
-      <div class="card-header">
-        <div class="card-number">3</div>
-        <div class="card-title">5 Useful Python Scripts for Building Your First AI Agent</div>
-      </div>
-      <span class="badge" style="background:#6366f1">🛠️ AI도구활용</span>
-      <div class="meta-row">
-        <span class="meta-chip">🌐 <strong>KDnuggets</strong></span>
-        <span class='meta-chip'>🗓 <strong>2026.11.30 22:00 KST</strong></span>
-        <span class="meta-chip">관련도 <strong>4점</strong></span>
-      </div>
-      <p class="summary">5개의 유용한 파이썬 스크립트를 통해 AI 에이전트를 구축하는 방법을 다룬다.</p>
-      <div class="card-footer">
-        <a class="read-btn" href="https://www.kdnuggets.com/5-useful-python-scripts-for-building-your-first-ai-agent" target="_blank" rel="noopener">원문 보기 →</a>
-      </div>
-    </div>
       </div>
     </div></main>
   </div>
