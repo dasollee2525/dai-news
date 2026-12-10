@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T19:11:03.575381+09:00",
+  "count": 1,
+  "articles": [
+    {
+      "title": "5 Science Projects You Can Run with AI Agents",
+      "link": "https://www.kdnuggets.com/5-science-projects-you-can-run-with-ai-agents",
+      "summary_raw": "Run five weekend projects with Claude Code and open data: hunt for transiting planets in TESS light curves, screen solar cell materials, find the first gravitational wave, measure aftershocks and check your city's warming trend.",
+      "source": "KDnuggets",
+      "lang": "en",
+      "region": "international",
+      "published_at": "2026-12-09T22:00:00+09:00",
+      "score": 4,
+      "category": "AI도구활용",
+      "summary_ko": "Claude 코드와 오픈 데이터를 활용해 다양한 AI 프로젝트를 실행할 수 있는 방법을 제시하며, 데이터 분석가들이 적용할 수 있는 유용한 실사례임.",
+      "reason": "데이터 분석가가 AI를 실무에 활용할 수 있는 구체적인 방법을 포함하고 있음."
+    }
+  ]
+}
