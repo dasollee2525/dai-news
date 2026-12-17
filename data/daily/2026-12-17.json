@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T11:03:26.175061+09:00",
+  "count": 1,
+  "articles": [
+    {
+      "title": "I Built 20+ Pipelines in 3 Months With LLMs. Design Became the Hard Part",
+      "link": "https://towardsdatascience.com/i-built-20-pipelines-in-3-months-with-llms-design-became-the-hard-part/",
+      "summary_raw": "<p>How agents, data apps, and automation bots are pulling data scientists toward solution-architect work.</p>\n<p>The post <a href=\"https://towardsdatascience.com/i-built-20-pipelines-in-3-months-with-llms-design-became-the-hard-part/\">I Built 20+ Pipelines in 3 Months With LLMs. Design Became the Hard Part</a> appeared first on <a href=\"https://towardsdatascience.com\">Towards Data Science</a>.</p>",
+      "source": "Towards Data Science",
+      "lang": "en",
+      "region": "international",
+      "published_at": "2026-12-15T21:00:00+09:00",
+      "score": 4,
+      "category": "데이터분석+AI",
+      "summary_ko": "LLM을 활용하여 3개월 동안 20개 이상의 데이터 파이프라인을 구축한 사례를 통해 데이터 분석 업무에 AI 도구를 어떻게 통합할 수 있는지를 보여준다. 이러한 경험은 데이터 분석가가 AI의 자동화 및 작업 흐름 설계에 도움이 될 수 있는 실용적인 통찰력을 제공한다.",
+      "reason": "데이터 분석가가 실무에 LLM을 활용한 구체적인 사례를 다루고 있어 유용함."
+    }
+  ]
+}
