@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T10:01:54.087084+09:00",
+  "count": 1,
+  "articles": [
+    {
+      "title": "Hybrid Text-to-SQL Evaluation: High Accuracy at a Lower Cost than an LLM Judge",
+      "link": "https://towardsdatascience.com/hybrid-text-to-sql-evaluation-high-accuracy-for-lower-cost-than-an-llm-judge/",
+      "summary_raw": "<p>Table alignment, claim linking, and a decision model checklist improve judge reliability on multi-step text-to-SQL agent traces.</p>\n<p>The post <a href=\"https://towardsdatascience.com/hybrid-text-to-sql-evaluation-high-accuracy-for-lower-cost-than-an-llm-judge/\">Hybrid Text-to-SQL Evaluation: High Accuracy at a Lower Cost than an LLM Judge</a> appeared first on <a href=\"https://towardsdatascience.com\">Towards Data Science</a>.</p>",
+      "source": "Towards Data Science",
+      "lang": "en",
+      "region": "international",
+      "published_at": "2026-12-18T21:00:00+09:00",
+      "score": 5,
+      "category": "LLM응용",
+      "summary_ko": "하이브리드 텍스트-투-SQL는 LLM을 활용하여 SQL 생성의 정확성을 높이는 방법을 제시하며, 데이터 분석 업무 자동화에 직접 적용할 수 있습니다.",
+      "reason": "데이터 분석에서 LLM을 활용한 실질적인 사례"
+    }
+  ]
+}
