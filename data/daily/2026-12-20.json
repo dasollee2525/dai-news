@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T09:30:11.424969+09:00",
+  "count": 3,
+  "articles": [
+    {
+      "title": "You’re Probably Not Using ChatGPT to Its Full Potential: 10 Plugins Worth Installing",
+      "link": "https://www.kdnuggets.com/youre-probably-not-using-chatgpt-to-its-full-potential-10-plugins-worth-installing",
+      "summary_raw": "Discover 10 ChatGPT plugins for creating visuals and diagrams, accessing the latest documentation, researching, personalizing writing, scraping websites, analyzing data, managing notes, building apps, and generating videos.",
+      "source": "KDnuggets",
+      "lang": "en",
+      "region": "international",
+      "published_at": "2026-12-19T22:00:00+09:00",
+      "score": 5,
+      "category": "AI도구활용",
+      "summary_ko": "이 기사는 데이터 분석가들이 ChatGPT의 플러그인을 활용하여 데이터 분석 작업을 효율적으로 수행할 수 있는 방법을 제시한다. 특히, 데이터 분석과 관련된 플러그인을 통해 데이터 시각화 및 분석 작업의 자동화를 지원한다.",
+      "reason": "ChatGPT 플러그인을 통해 데이터 분석 작업을 직관적으로 개선할 수 있는 구체적인 방법을 제공."
+    },
+    {
+      "title": "구글, 대화 5번으로 AI 미세조정하는 에이전트 공개...평균 90분도 안 걸려",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218632",
+      "summary_raw": "구글이 전문 엔지니어의 도움 없이도 대화 몇 차례로 AI 모델을 미세조정할 수 있는 에이전트를 공개했다. 의사나 과학자 등 AI 개발 경험이 부족한 전문가들도 자신이 보유한 데이터로 업무에 특화한 AI 모델을 직접 개발할 수 있도록 한 것이다.구글은 18일(현지시간) 공식 블로그를 통해 데이터 분석부터 모델 선정, 미세조정과 성능 평가까지 자동으로 수행하는 자율형 에이전트 '모델 스페셜라이저(Model Specializer)'를 공개했다.구글은 그동안 분야별 전문가들이 연구 아이디어를 실제 AI 모델로 구현하기 위해서는 머신러닝 엔",
+      "source": "AI타임스",
+      "lang": "ko",
+      "region": "domestic",
+      "published_at": "2026-12-20T02:51:30+09:00",
+      "score": 4,
+      "category": "데이터분석+AI",
+      "summary_ko": "구글의 자율형 AI 에이전트는 데이터 분석과 모델링을 자동으로 수행할 수 있어 분석가에게 유용할 수 있다.",
+      "reason": "AI를 데이터 분석 활동에 직접 활용할 수 있는 도구 개발에 관한 내용"
+    },
+    {
+      "title": "Hybrid Text-to-SQL Evaluation: High Accuracy at a Lower Cost than an LLM Judge",
+      "link": "https://towardsdatascience.com/hybrid-text-to-sql-evaluation-high-accuracy-for-lower-cost-than-an-llm-judge/",
+      "summary_raw": "<p>Table alignment, claim linking, and a decision model checklist improve judge reliability on multi-step text-to-SQL agent traces.</p>\n<p>The post <a href=\"https://towardsdatascience.com/hybrid-text-to-sql-evaluation-high-accuracy-for-lower-cost-than-an-llm-judge/\">Hybrid Text-to-SQL Evaluation: High Accuracy at a Lower Cost than an LLM Judge</a> appeared first on <a href=\"https://towardsdatascience.com\">Towards Data Science</a>.</p>",
+      "source": "Towards Data Science",
+      "lang": "en",
+      "region": "international",
+      "published_at": "2026-12-18T21:00:00+09:00",
+      "score": 4,
+      "category": "LLM응용",
+      "summary_ko": "텍스트-투-SQL 평가 방식을 통해 데이터 전문가가 SQL 쿼리를 효율적으로 작성하는 방법을 제공.",
+      "reason": "데이터 분석 워크플로우에서 LLM을 활용한 실용적인 내용"
+    }
+  ]
+}
