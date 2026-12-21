@@ -178,10 +178,10 @@
     <aside class="sidebar">
     <div class="sidebar-section">
       <div class="sidebar-title">카테고리</div>
-      <button class="filter-btn cat-btn active" onclick="setCategory('all', this)"><span class="dot" style="background:#6366f1"></span>전체 <span class="count">8</span></button>
-<button class="filter-btn cat-btn" onclick="setCategory('AI도구활용', this)"><span class="dot" style="background:#6366f1"></span>AI도구활용 <span class="count">3</span></button>
+      <button class="filter-btn cat-btn active" onclick="setCategory('all', this)"><span class="dot" style="background:#6366f1"></span>전체 <span class="count">10</span></button>
+<button class="filter-btn cat-btn" onclick="setCategory('AI도구활용', this)"><span class="dot" style="background:#6366f1"></span>AI도구활용 <span class="count">4</span></button>
 <button class="filter-btn cat-btn" onclick="setCategory('데이터분석+AI', this)"><span class="dot" style="background:#0ea5e9"></span>데이터분석+AI <span class="count">2</span></button>
-<button class="filter-btn cat-btn" onclick="setCategory('LLM응용', this)"><span class="dot" style="background:#8b5cf6"></span>LLM응용 <span class="count">2</span></button>
+<button class="filter-btn cat-btn" onclick="setCategory('LLM응용', this)"><span class="dot" style="background:#8b5cf6"></span>LLM응용 <span class="count">3</span></button>
 <button class="filter-btn cat-btn" onclick="setCategory('생산성', this)"><span class="dot" style="background:#10b981"></span>생산성 <span class="count">1</span></button>
 
     </div>
@@ -197,14 +197,59 @@
       <a href="archive.html" style="display:flex;align-items:center;gap:8px;padding:8px 10px;color:#94a3b8;font-size:13px;text-decoration:none;border-radius:8px;transition:all 0.15s;" onmouseover="this.style.background='#0f172a';this.style.color='#e2e8f0'" onmouseout="this.style.background='';this.style.color='#94a3b8'">📂 전체 아카이브 →</a>
     </div></aside>
     <main>
-    <div class="date-section" data-date="2026-12-20">
-      <button class="date-toggle" data-date="2026-12-20" onclick="toggleDate('2026-12-20')">
-        <span class="date-label">📅 2026년 12월 20일</span>
+    <div class="date-section" data-date="2026-12-21">
+      <button class="date-toggle" data-date="2026-12-21" onclick="toggleDate('2026-12-21')">
+        <span class="date-label">📅 2026년 12월 21일</span>
         <span class="date-chip today">오늘</span>
         <span class="toggle-icon">▼</span>
       </button>
       <div class="date-divider"></div>
-      <div class="date-cards" id="cards-2026-12-20">
+      <div class="date-cards" id="cards-2026-12-21">
+        
+    <div class="card" data-category="AI도구활용" data-score="5" data-date="2026-12-19T22:00:00">
+      <div class="card-header">
+        <div class="card-number">1</div>
+        <div class="card-title">You’re Probably Not Using ChatGPT to Its Full Potential: 10 Plugins Worth Installing</div>
+      </div>
+      <span class="badge" style="background:#6366f1">🛠️ AI도구활용</span>
+      <div class="meta-row">
+        <span class="meta-chip">🌐 <strong>KDnuggets</strong></span>
+        <span class='meta-chip'>🗓 <strong>2026.12.19 22:00 KST</strong></span>
+        <span class="meta-chip">관련도 <strong>5점</strong></span>
+      </div>
+      <p class="summary">ChatGPT의 10가지 플러그인은 데이터 분석 업무에 직접 활용 가능하여, 분석가들이 더 효과적으로 업무를 수행할 수 있는 방법을 제공합니다.</p>
+      <div class="card-footer">
+        <a class="read-btn" href="https://www.kdnuggets.com/youre-probably-not-using-chatgpt-to-its-full-potential-10-plugins-worth-installing" target="_blank" rel="noopener">원문 보기 →</a>
+      </div>
+    </div>
+
+    <div class="card" data-category="LLM응용" data-score="4" data-date="2026-12-20T02:51:30">
+      <div class="card-header">
+        <div class="card-number">2</div>
+        <div class="card-title">구글, 대화 5번으로 AI 미세조정하는 에이전트 공개...평균 90분도 안 걸려</div>
+      </div>
+      <span class="badge" style="background:#8b5cf6">🤖 LLM응용</span>
+      <div class="meta-row">
+        <span class="meta-chip">🇰🇷 <strong>AI타임스</strong></span>
+        <span class='meta-chip'>🗓 <strong>2026.12.20 02:51 KST</strong></span>
+        <span class="meta-chip">관련도 <strong>4점</strong></span>
+      </div>
+      <p class="summary">구글의 AI 모델 미세조정 기능은 분석가가 갖고 있는 데이터를 활용하여 모델을 쉽게 사용할 수 있도록 돕는다.</p>
+      <div class="card-footer">
+        <a class="read-btn" href="https://www.aitimes.com/news/articleView.html?idxno=218632" target="_blank" rel="noopener">원문 보기 →</a>
+      </div>
+    </div>
+      </div>
+    </div>
+
+    <div class="date-section" data-date="2026-12-20">
+      <button class="date-toggle collapsed" data-date="2026-12-20" onclick="toggleDate('2026-12-20')">
+        <span class="date-label">📅 2026년 12월 20일</span>
+        <span class="date-chip">3개 선별</span>
+        <span class="toggle-icon">▼</span>
+      </button>
+      <div class="date-divider"></div>
+      <div class="date-cards collapsed" id="cards-2026-12-20">
         
     <div class="card" data-category="AI도구활용" data-score="5" data-date="2026-12-19T22:00:00">
       <div class="card-header">
@@ -396,22 +441,6 @@
       </button>
       <div class="date-divider"></div>
       <div class="date-cards collapsed" id="cards-2026-12-14">
-        
-            <div class="empty-state">
-              <div class="icon">🔍</div>
-              <p>기준에 맞는 뉴스를 찾지 못했습니다.</p>
-            </div>
-      </div>
-    </div>
-
-    <div class="date-section" data-date="2026-12-13">
-      <button class="date-toggle collapsed" data-date="2026-12-13" onclick="toggleDate('2026-12-13')">
-        <span class="date-label">📅 2026년 12월 13일</span>
-        <span class="date-chip">0개 선별</span>
-        <span class="toggle-icon">▼</span>
-      </button>
-      <div class="date-divider"></div>
-      <div class="date-cards collapsed" id="cards-2026-12-13">
         
             <div class="empty-state">
               <div class="icon">🔍</div>

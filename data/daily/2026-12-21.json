@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T09:55:52.025165+09:00",
+  "count": 2,
+  "articles": [
+    {
+      "title": "You’re Probably Not Using ChatGPT to Its Full Potential: 10 Plugins Worth Installing",
+      "link": "https://www.kdnuggets.com/youre-probably-not-using-chatgpt-to-its-full-potential-10-plugins-worth-installing",
+      "summary_raw": "Discover 10 ChatGPT plugins for creating visuals and diagrams, accessing the latest documentation, researching, personalizing writing, scraping websites, analyzing data, managing notes, building apps, and generating videos.",
+      "source": "KDnuggets",
+      "lang": "en",
+      "region": "international",
+      "published_at": "2026-12-19T22:00:00+09:00",
+      "score": 5,
+      "category": "AI도구활용",
+      "summary_ko": "ChatGPT의 10가지 플러그인은 데이터 분석 업무에 직접 활용 가능하여, 분석가들이 더 효과적으로 업무를 수행할 수 있는 방법을 제공합니다.",
+      "reason": "직접적으로 데이터 분석가가 활용할 수 있는 AI 도구 및 플러그인 소개"
+    },
+    {
+      "title": "구글, 대화 5번으로 AI 미세조정하는 에이전트 공개...평균 90분도 안 걸려",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218632",
+      "summary_raw": "구글이 전문 엔지니어의 도움 없이도 대화 몇 차례로 AI 모델을 미세조정할 수 있는 에이전트를 공개했다. 의사나 과학자 등 AI 개발 경험이 부족한 전문가들도 자신이 보유한 데이터로 업무에 특화한 AI 모델을 직접 개발할 수 있도록 한 것이다.구글은 18일(현지시간) 공식 블로그를 통해 데이터 분석부터 모델 선정, 미세조정과 성능 평가까지 자동으로 수행하는 자율형 에이전트 '모델 스페셜라이저(Model Specializer)'를 공개했다.구글은 그동안 분야별 전문가들이 연구 아이디어를 실제 AI 모델로 구현하기 위해서는 머신러닝 엔",
+      "source": "AI타임스",
+      "lang": "ko",
+      "region": "domestic",
+      "published_at": "2026-12-20T02:51:30+09:00",
+      "score": 4,
+      "category": "LLM응용",
+      "summary_ko": "구글의 AI 모델 미세조정 기능은 분석가가 갖고 있는 데이터를 활용하여 모델을 쉽게 사용할 수 있도록 돕는다.",
+      "reason": "전문가가 아닌 일반 사용자도 AI 모델을 적용할 수 있는 구체적인 방법 제시."
+    }
+  ]
+}
