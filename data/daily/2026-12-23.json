@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T10:58:47.865797+09:00",
+  "count": 1,
+  "articles": [
+    {
+      "title": "How I’m Actually Using Claude Duet (With $500 in Weekly Credits)",
+      "link": "https://www.analyticsvidhya.com/blog/2026/12/claude-duet-review/",
+      "summary_raw": "<p>Most AI assistants wait for you to type. Claude Duet takes a more proactive approach. It works from its own cloud computer, checks your connected apps and notifies you when something needs attention. I&#8217;ve been using Duet for weeks to manage follow-ups, monitor conversations and prepare my morning brief. One interesting part of my experience [&#8230;]</p>\n<p>The post <a href=\"https://www.analyticsvidhya.com/blog/2026/12/claude-duet-review/\">How I’m Actually Using Claude Duet (With $500 i",
+      "source": "Analytics Vidhya",
+      "lang": "en",
+      "region": "international",
+      "published_at": "2026-12-22T17:01:11+09:00",
+      "score": 5,
+      "category": "AI도구활용",
+      "summary_ko": "Claude Duet을 활용하여 업무의 자동화 및 생산성 향상을 이룬 사례로, 데이터 분석가들이 실무에서 즉시 활용할 수 있는 방법을 제시하고 있습니다.",
+      "reason": "구체적인 AI 도구 활용 사례를 제공하여 데이터 분석 업무에 적용 가능."
+    }
+  ]
+}
