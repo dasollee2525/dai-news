@@ -178,10 +178,11 @@
     <aside class="sidebar">
     <div class="sidebar-section">
       <div class="sidebar-title">카테고리</div>
-      <button class="filter-btn cat-btn active" onclick="setCategory('all', this)"><span class="dot" style="background:#6366f1"></span>전체 <span class="count">9</span></button>
-<button class="filter-btn cat-btn" onclick="setCategory('AI도구활용', this)"><span class="dot" style="background:#6366f1"></span>AI도구활용 <span class="count">4</span></button>
-<button class="filter-btn cat-btn" onclick="setCategory('데이터분석+AI', this)"><span class="dot" style="background:#0ea5e9"></span>데이터분석+AI <span class="count">2</span></button>
+      <button class="filter-btn cat-btn active" onclick="setCategory('all', this)"><span class="dot" style="background:#6366f1"></span>전체 <span class="count">12</span></button>
+<button class="filter-btn cat-btn" onclick="setCategory('AI도구활용', this)"><span class="dot" style="background:#6366f1"></span>AI도구활용 <span class="count">6</span></button>
+<button class="filter-btn cat-btn" onclick="setCategory('데이터분석+AI', this)"><span class="dot" style="background:#0ea5e9"></span>데이터분석+AI <span class="count">1</span></button>
 <button class="filter-btn cat-btn" onclick="setCategory('LLM응용', this)"><span class="dot" style="background:#8b5cf6"></span>LLM응용 <span class="count">3</span></button>
+<button class="filter-btn cat-btn" onclick="setCategory('AI트렌드', this)"><span class="dot" style="background:#f59e0b"></span>AI트렌드 <span class="count">1</span></button>
 
     </div>
     <div class="sidebar-section">
@@ -196,14 +197,93 @@
       <a href="archive.html" style="display:flex;align-items:center;gap:8px;padding:8px 10px;color:#94a3b8;font-size:13px;text-decoration:none;border-radius:8px;transition:all 0.15s;" onmouseover="this.style.background='#0f172a';this.style.color='#e2e8f0'" onmouseout="this.style.background='';this.style.color='#94a3b8'">📂 전체 아카이브 →</a>
     </div></aside>
     <main>
-    <div class="date-section" data-date="2026-12-23">
-      <button class="date-toggle" data-date="2026-12-23" onclick="toggleDate('2026-12-23')">
-        <span class="date-label">📅 2026년 12월 23일</span>
+    <div class="date-section" data-date="2026-12-24">
+      <button class="date-toggle" data-date="2026-12-24" onclick="toggleDate('2026-12-24')">
+        <span class="date-label">📅 2026년 12월 24일</span>
         <span class="date-chip today">오늘</span>
         <span class="toggle-icon">▼</span>
       </button>
       <div class="date-divider"></div>
-      <div class="date-cards" id="cards-2026-12-23">
+      <div class="date-cards" id="cards-2026-12-24">
+        
+    <div class="card" data-category="AI도구활용" data-score="5" data-date="2026-12-22T17:01:11">
+      <div class="card-header">
+        <div class="card-number">1</div>
+        <div class="card-title">How I’m Actually Using Claude Duet (With $500 in Weekly Credits)</div>
+      </div>
+      <span class="badge" style="background:#6366f1">🛠️ AI도구활용</span>
+      <div class="meta-row">
+        <span class="meta-chip">🌐 <strong>Analytics Vidhya</strong></span>
+        <span class='meta-chip'>🗓 <strong>2026.12.22 17:01 KST</strong></span>
+        <span class="meta-chip">관련도 <strong>5점</strong></span>
+      </div>
+      <p class="summary">클로드 듀엣을 활용하여 생산성을 높이는 방법을 구체적인 실사용 사례로 설명한다.</p>
+      <div class="card-footer">
+        <a class="read-btn" href="https://www.analyticsvidhya.com/blog/2026/12/claude-duet-review/" target="_blank" rel="noopener">원문 보기 →</a>
+      </div>
+    </div>
+
+    <div class="card" data-category="AI트렌드" data-score="4" data-date="2026-12-23T21:00:00">
+      <div class="card-header">
+        <div class="card-number">2</div>
+        <div class="card-title">7 Steps to AI-Ready Production Tables, From Data Catalog to Evals</div>
+      </div>
+      <span class="badge" style="background:#f59e0b">📡 AI트렌드</span>
+      <div class="meta-row">
+        <span class="meta-chip">🌐 <strong>Towards Data Science</strong></span>
+        <span class='meta-chip'>🗓 <strong>2026.12.23 21:00 KST</strong></span>
+        <span class="meta-chip">관련도 <strong>4점</strong></span>
+      </div>
+      <p class="summary">AI 에이전트를 위한 데이터 준비 과정을 설명하고 있어 실무에 적용 가능한 내용이 있다.</p>
+      <div class="card-footer">
+        <a class="read-btn" href="https://towardsdatascience.com/7-steps-to-ai-ready-production-tables-from-data-catalog-to-evals/" target="_blank" rel="noopener">원문 보기 →</a>
+      </div>
+    </div>
+
+    <div class="card" data-category="AI도구활용" data-score="4" data-date="2026-12-24T10:29:12">
+      <div class="card-header">
+        <div class="card-number">3</div>
+        <div class="card-title">Promptfoo in Action: Catching Prompt Injection Before It Reaches Production</div>
+      </div>
+      <span class="badge" style="background:#6366f1">🛠️ AI도구활용</span>
+      <div class="meta-row">
+        <span class="meta-chip">🌐 <strong>Analytics Vidhya</strong></span>
+        <span class='meta-chip'>🗓 <strong>2026.12.24 10:29 KST</strong></span>
+        <span class="meta-chip">관련도 <strong>4점</strong></span>
+      </div>
+      <p class="summary">Prompt Injection을 방지하기 위한 AI 도구 활용법을 다루며, 실무에 적용할 수 있는 논리적 접근 방식이다.</p>
+      <div class="card-footer">
+        <a class="read-btn" href="https://www.analyticsvidhya.com/blog/2026/12/promptfoo-ai-expense-approver-hack/" target="_blank" rel="noopener">원문 보기 →</a>
+      </div>
+    </div>
+
+    <div class="card" data-category="LML응용" data-score="4" data-date="2026-12-24T00:00:00">
+      <div class="card-header">
+        <div class="card-number">4</div>
+        <div class="card-title">The Team Behind n8n Just Released an Open-Source AI Agent With Its Own Computer</div>
+      </div>
+      <span class="badge" style="background:#6b7280">📌 LML응용</span>
+      <div class="meta-row">
+        <span class="meta-chip">🌐 <strong>KDnuggets</strong></span>
+        <span class='meta-chip'>🗓 <strong>2026.12.24 00:00 KST</strong></span>
+        <span class="meta-chip">관련도 <strong>4점</strong></span>
+      </div>
+      <p class="summary">오픈소스 AI 에이전트를 설정하고 연결하여 자동화 작업을 수행하는 방법에 대해 다룬다.</p>
+      <div class="card-footer">
+        <a class="read-btn" href="https://www.kdnuggets.com/the-team-behind-n8n-just-released-an-open-source-ai-agent-with-its-own-computer" target="_blank" rel="noopener">원문 보기 →</a>
+      </div>
+    </div>
+      </div>
+    </div>
+
+    <div class="date-section" data-date="2026-12-23">
+      <button class="date-toggle collapsed" data-date="2026-12-23" onclick="toggleDate('2026-12-23')">
+        <span class="date-label">📅 2026년 12월 23일</span>
+        <span class="date-chip">1개 선별</span>
+        <span class="toggle-icon">▼</span>
+      </button>
+      <div class="date-divider"></div>
+      <div class="date-cards collapsed" id="cards-2026-12-23">
         
     <div class="card" data-category="AI도구활용" data-score="5" data-date="2026-12-22T17:01:11">
       <div class="card-header">
@@ -398,34 +478,6 @@
       <p class="summary">오픈AI의 닷츠를 활용해 이메일 대행 업무를 자동화할 수 있다는 점에서, 데이터 분석가들이 활용할 수 있는 가능성이 있다.</p>
       <div class="card-footer">
         <a class="read-btn" href="https://www.aitimes.com/news/articleView.html?idxno=218503" target="_blank" rel="noopener">원문 보기 →</a>
-      </div>
-    </div>
-      </div>
-    </div>
-
-    <div class="date-section" data-date="2026-12-17">
-      <button class="date-toggle collapsed" data-date="2026-12-17" onclick="toggleDate('2026-12-17')">
-        <span class="date-label">📅 2026년 12월 17일</span>
-        <span class="date-chip">1개 선별</span>
-        <span class="toggle-icon">▼</span>
-      </button>
-      <div class="date-divider"></div>
-      <div class="date-cards collapsed" id="cards-2026-12-17">
-        
-    <div class="card" data-category="데이터분석+AI" data-score="4" data-date="2026-12-15T21:00:00">
-      <div class="card-header">
-        <div class="card-number">1</div>
-        <div class="card-title">I Built 20+ Pipelines in 3 Months With LLMs. Design Became the Hard Part</div>
-      </div>
-      <span class="badge" style="background:#0ea5e9">📊 데이터분석+AI</span>
-      <div class="meta-row">
-        <span class="meta-chip">🌐 <strong>Towards Data Science</strong></span>
-        <span class='meta-chip'>🗓 <strong>2026.12.15 21:00 KST</strong></span>
-        <span class="meta-chip">관련도 <strong>4점</strong></span>
-      </div>
-      <p class="summary">LLM을 활용하여 3개월 동안 20개 이상의 데이터 파이프라인을 구축한 사례를 통해 데이터 분석 업무에 AI 도구를 어떻게 통합할 수 있는지를 보여준다. 이러한 경험은 데이터 분석가가 AI의 자동화 및 작업 흐름 설계에 도움이 될 수 있는 실용적인 통찰력을 제공한다.</p>
-      <div class="card-footer">
-        <a class="read-btn" href="https://towardsdatascience.com/i-built-20-pipelines-in-3-months-with-llms-design-became-the-hard-part/" target="_blank" rel="noopener">원문 보기 →</a>
       </div>
     </div>
       </div>
