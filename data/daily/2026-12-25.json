@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T11:11:55.618198+09:00",
+  "count": 4,
+  "articles": [
+    {
+      "title": "[AI리더의 서가] 하네스 엔지니어링 클로드 코드로 내 일을 대신하는 AI 에이전트 만들기",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218565",
+      "summary_raw": "하네스 엔지니어링 클로드 코드로 내 일을 대신하는 AI 에이전트 만들기서지영 | 한빛미디어2026년 9월 21일추천이유저자가 AI가 일관되고 안정적으로 작동하도록 환경을 설계하는 하네스 엔지니어링을 클로드 코드로 직접 구현하는 방법을 단계별로 안내합니다. 코딩 없이 한국어 스펙으로 15가지 실무 에이전트를 만들며 도구가 바뀌어도 재사용 가능한 지속 가능한 AI 자동화 체계를 익힐 수 있습니다.상세보기 같은 AI를 쓰는데 사람마다 결과가 다르게 나오는 일은 팀에서 에이전트를 쓰기 시작하면 겪기 쉬운 일이다. 서지영 저『하네스 엔지니어",
+      "source": "AI타임스",
+      "lang": "ko",
+      "region": "domestic",
+      "published_at": "2026-12-25T18:00:00+09:00",
+      "score": 5,
+      "category": "AI도구활용",
+      "summary_ko": "하네스 엔지니어링을 활용해 클로드 코드로 다양한 AI 에이전트를 생성하는 방법을 제공. 실무에서 AI를 효과적으로 활용할 수 있는 기초를 다질 수 있음.",
+      "reason": "AI 에이전트를 통해 데이터 분석 업무의 효율성을 높일 수 있는 실습 내용을 포함하고 있음."
+    },
+    {
+      "title": "오픈AI '닷츠', 이제 회의도 듣는다...후속 업무 알아서 준비",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218833",
+      "summary_raw": "오픈AI가 개인용 AI 에이전트 '닷츠(Dots)'에 회의 내용을 실시간으로 파악하고 후속 업무까지 지원하는 기능을 추가했다. 회의록 작성에 그치지 않고, 사용자가 회의 중 약속한 업무를 별도의 지시 없이 미리 시작하는 것이 특징이다.오픈AI는 22일(현지시간) 업데이트 안내를 통해 닷츠에 회의 기록과 비공개 질의응답, 후속 업무 초안 작성 기능을 도입했다고 밝혔다. 이달 초 닷츠의 제공 범위를 확대하면서 예고했던 기능이다.닷츠는 맥 컴퓨터의 마이크와 시스템 오디오를 이용해 온라인 회의와 대면 회의 모두 기록할 수 있다. 화상회의에",
+      "source": "AI타임스",
+      "lang": "ko",
+      "region": "domestic",
+      "published_at": "2026-12-25T02:32:11+09:00",
+      "score": 4,
+      "category": "AI도구활용",
+      "summary_ko": "오픈AI의 개인 AI 에이전트 닷츠가 회의 내용을 실시간으로 분석하는 기능을 추가하여 업무 속도를 높일 수 있는 방법을 제시함.",
+      "reason": "회의록 작성 외에도 후속 업무 지원 기능이 데이터 분석 업무에 간접적인 도움을 줄 수 있음."
+    },
+    {
+      "title": "[AI리더의 서가] 클로드 스킬 가이드",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218564",
+      "summary_raw": "클로드 스킬 가이드홍순성 | 한빛미디어2026년 11월 5일추천이유이 책은 AI와의 반복적인 상호작용을 스킬 파일로 체계화하여 프롬프트 입력을 줄이고 일의 질을 높이는 방법을 제시합니다. 저자가 제공하는 40개의 실무 스킬과 단계별 학습으로 직장인부터 창업자까지 누구나 AI 활용 역량을 갖출 수 있습니다.상세보기 프롬프트를 잘 쓰는 법 다음에 오는 질문은 한 번 가르친 일을 어떻게 매번 다시 설명하지 않느냐다. 지난 5일 한빛미디어가 펴낸 홍순성 저『클로드 스킬 가이드』가 그 방법을 다룬다. 스킬은 클로드에게 일하는 방식을 가르쳐",
+      "source": "AI타임스",
+      "lang": "ko",
+      "region": "domestic",
+      "published_at": "2026-12-24T18:00:00+09:00",
+      "score": 4,
+      "category": "생산성",
+      "summary_ko": "AI와의 상호작용을 스킬 파일로 체계화하여 프롬프트 입력을 줄이면서 작업 효율을 높이는 방법을 제시함.",
+      "reason": "직장 내 AI 활용에 대한 실질적인 가이드를 제공함."
+    },
+    {
+      "title": "The Team Behind n8n Just Released an Open-Source AI Agent With Its Own Computer",
+      "link": "https://www.kdnuggets.com/the-team-behind-n8n-just-released-an-open-source-ai-agent-with-its-own-computer",
+      "summary_raw": "Discover Nod, an open-source personal AI assistant from the team behind n8n, and learn how to set it up with GLM-5.4, connect your applications, and automate everyday tasks.",
+      "source": "KDnuggets",
+      "lang": "en",
+      "region": "international",
+      "published_at": "2026-12-24T00:00:00+09:00",
+      "score": 4,
+      "category": "생산성",
+      "summary_ko": "n8n 팀이 개발한 AI 에이전트를 통해 개인의 반복 작업을 자동화하는 방법을 다룬다.",
+      "reason": "데이터 분석가가 실무에서 활용할 수 있는 자동화 도구를 제공함."
+    }
+  ]
+}
