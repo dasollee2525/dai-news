@@ -178,8 +178,8 @@
     <aside class="sidebar">
     <div class="sidebar-section">
       <div class="sidebar-title">카테고리</div>
-      <button class="filter-btn cat-btn active" onclick="setCategory('all', this)"><span class="dot" style="background:#6366f1"></span>전체 <span class="count">15</span></button>
-<button class="filter-btn cat-btn" onclick="setCategory('AI도구활용', this)"><span class="dot" style="background:#6366f1"></span>AI도구활용 <span class="count">7</span></button>
+      <button class="filter-btn cat-btn active" onclick="setCategory('all', this)"><span class="dot" style="background:#6366f1"></span>전체 <span class="count">16</span></button>
+<button class="filter-btn cat-btn" onclick="setCategory('AI도구활용', this)"><span class="dot" style="background:#6366f1"></span>AI도구활용 <span class="count">8</span></button>
 <button class="filter-btn cat-btn" onclick="setCategory('데이터분석+AI', this)"><span class="dot" style="background:#0ea5e9"></span>데이터분석+AI <span class="count">1</span></button>
 <button class="filter-btn cat-btn" onclick="setCategory('LLM응용', this)"><span class="dot" style="background:#8b5cf6"></span>LLM응용 <span class="count">3</span></button>
 <button class="filter-btn cat-btn" onclick="setCategory('생산성', this)"><span class="dot" style="background:#10b981"></span>생산성 <span class="count">2</span></button>
@@ -198,14 +198,59 @@
       <a href="archive.html" style="display:flex;align-items:center;gap:8px;padding:8px 10px;color:#94a3b8;font-size:13px;text-decoration:none;border-radius:8px;transition:all 0.15s;" onmouseover="this.style.background='#0f172a';this.style.color='#e2e8f0'" onmouseout="this.style.background='';this.style.color='#94a3b8'">📂 전체 아카이브 →</a>
     </div></aside>
     <main>
-    <div class="date-section" data-date="2026-12-25">
-      <button class="date-toggle" data-date="2026-12-25" onclick="toggleDate('2026-12-25')">
-        <span class="date-label">📅 2026년 12월 25일</span>
+    <div class="date-section" data-date="2026-12-26">
+      <button class="date-toggle" data-date="2026-12-26" onclick="toggleDate('2026-12-26')">
+        <span class="date-label">📅 2026년 12월 26일</span>
         <span class="date-chip today">오늘</span>
         <span class="toggle-icon">▼</span>
       </button>
       <div class="date-divider"></div>
-      <div class="date-cards" id="cards-2026-12-25">
+      <div class="date-cards" id="cards-2026-12-26">
+        
+    <div class="card" data-category="LLM응용" data-score="5" data-date="2026-12-25T18:00:00">
+      <div class="card-header">
+        <div class="card-number">1</div>
+        <div class="card-title">[AI리더의 서가] 하네스 엔지니어링 클로드 코드로 내 일을 대신하는 AI 에이전트 만들기</div>
+      </div>
+      <span class="badge" style="background:#8b5cf6">🤖 LLM응용</span>
+      <div class="meta-row">
+        <span class="meta-chip">🇰🇷 <strong>AI타임스</strong></span>
+        <span class='meta-chip'>🗓 <strong>2026.12.25 18:00 KST</strong></span>
+        <span class="meta-chip">관련도 <strong>5점</strong></span>
+      </div>
+      <p class="summary">하네스 엔지니어링을 통해 클로드 코드를 활용해 AI 에이전트를 단계별로 만드는 방법을 안내한다.</p>
+      <div class="card-footer">
+        <a class="read-btn" href="https://www.aitimes.com/news/articleView.html?idxno=218565" target="_blank" rel="noopener">원문 보기 →</a>
+      </div>
+    </div>
+
+    <div class="card" data-category="AI도구활용" data-score="4" data-date="2026-12-25T02:32:11">
+      <div class="card-header">
+        <div class="card-number">2</div>
+        <div class="card-title">오픈AI '닷츠', 이제 회의도 듣는다...후속 업무 알아서 준비</div>
+      </div>
+      <span class="badge" style="background:#6366f1">🛠️ AI도구활용</span>
+      <div class="meta-row">
+        <span class="meta-chip">🇰🇷 <strong>AI타임스</strong></span>
+        <span class='meta-chip'>🗓 <strong>2026.12.25 02:32 KST</strong></span>
+        <span class="meta-chip">관련도 <strong>4점</strong></span>
+      </div>
+      <p class="summary">오픈AI의 닷츠는 회의 내용을 보조하고 후속 업무를 자동으로 처리하여 생산성을 높인다.</p>
+      <div class="card-footer">
+        <a class="read-btn" href="https://www.aitimes.com/news/articleView.html?idxno=218833" target="_blank" rel="noopener">원문 보기 →</a>
+      </div>
+    </div>
+      </div>
+    </div>
+
+    <div class="date-section" data-date="2026-12-25">
+      <button class="date-toggle collapsed" data-date="2026-12-25" onclick="toggleDate('2026-12-25')">
+        <span class="date-label">📅 2026년 12월 25일</span>
+        <span class="date-chip">4개 선별</span>
+        <span class="toggle-icon">▼</span>
+      </button>
+      <div class="date-divider"></div>
+      <div class="date-cards collapsed" id="cards-2026-12-25">
         
     <div class="card" data-category="AI도구활용" data-score="5" data-date="2026-12-25T18:00:00">
       <div class="card-header">
@@ -500,34 +545,6 @@
         <span class="meta-chip">관련도 <strong>4점</strong></span>
       </div>
       <p class="summary">텍스트-투-SQL 평가 방식을 통해 데이터 전문가가 SQL 쿼리를 효율적으로 작성하는 방법을 제공.</p>
-      <div class="card-footer">
-        <a class="read-btn" href="https://towardsdatascience.com/hybrid-text-to-sql-evaluation-high-accuracy-for-lower-cost-than-an-llm-judge/" target="_blank" rel="noopener">원문 보기 →</a>
-      </div>
-    </div>
-      </div>
-    </div>
-
-    <div class="date-section" data-date="2026-12-19">
-      <button class="date-toggle collapsed" data-date="2026-12-19" onclick="toggleDate('2026-12-19')">
-        <span class="date-label">📅 2026년 12월 19일</span>
-        <span class="date-chip">1개 선별</span>
-        <span class="toggle-icon">▼</span>
-      </button>
-      <div class="date-divider"></div>
-      <div class="date-cards collapsed" id="cards-2026-12-19">
-        
-    <div class="card" data-category="LLM응용" data-score="5" data-date="2026-12-18T21:00:00">
-      <div class="card-header">
-        <div class="card-number">1</div>
-        <div class="card-title">Hybrid Text-to-SQL Evaluation: High Accuracy at a Lower Cost than an LLM Judge</div>
-      </div>
-      <span class="badge" style="background:#8b5cf6">🤖 LLM응용</span>
-      <div class="meta-row">
-        <span class="meta-chip">🌐 <strong>Towards Data Science</strong></span>
-        <span class='meta-chip'>🗓 <strong>2026.12.18 21:00 KST</strong></span>
-        <span class="meta-chip">관련도 <strong>5점</strong></span>
-      </div>
-      <p class="summary">하이브리드 텍스트-투-SQL는 LLM을 활용하여 SQL 생성의 정확성을 높이는 방법을 제시하며, 데이터 분석 업무 자동화에 직접 적용할 수 있습니다.</p>
       <div class="card-footer">
         <a class="read-btn" href="https://towardsdatascience.com/hybrid-text-to-sql-evaluation-high-accuracy-for-lower-cost-than-an-llm-judge/" target="_blank" rel="noopener">원문 보기 →</a>
       </div>
