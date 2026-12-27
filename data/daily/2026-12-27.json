@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T10:12:58.939743+09:00",
+  "count": 2,
+  "articles": [
+    {
+      "title": "[AI리더의 서가] 하네스 엔지니어링 클로드 코드로 내 일을 대신하는 AI 에이전트 만들기",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218565",
+      "summary_raw": "하네스 엔지니어링 클로드 코드로 내 일을 대신하는 AI 에이전트 만들기서지영 | 한빛미디어2026년 9월 21일추천이유저자가 AI가 일관되고 안정적으로 작동하도록 환경을 설계하는 하네스 엔지니어링을 클로드 코드로 직접 구현하는 방법을 단계별로 안내합니다. 코딩 없이 한국어 스펙으로 15가지 실무 에이전트를 만들며 도구가 바뀌어도 재사용 가능한 지속 가능한 AI 자동화 체계를 익힐 수 있습니다.상세보기 같은 AI를 쓰는데 사람마다 결과가 다르게 나오는 일은 팀에서 에이전트를 쓰기 시작하면 겪기 쉬운 일이다. 서지영 저『하네스 엔지니어",
+      "source": "AI타임스",
+      "lang": "ko",
+      "region": "domestic",
+      "published_at": "2026-12-25T18:00:00+09:00",
+      "score": 5,
+      "category": "LLM응용",
+      "summary_ko": "하네스 엔지니어링을 통해 클로드 코드를 사용하여 AI 에이전트를 만드는 방법을 안내.",
+      "reason": "AI 에이전트를 실무에 적용하는 구체적인 튜토리얼로 데이터를 분석하는 데 활용 가능."
+    },
+    {
+      "title": "Teaching Claude My Dashboard Style With One Reusable Skill",
+      "link": "https://towardsdatascience.com/teaching-claude-my-dashboard-style-with-one-reusable-skill/",
+      "summary_raw": "<p>How you can build a skill in Claude to set up a consistent design for all your dashboards</p>\n<p>The post <a href=\"https://towardsdatascience.com/teaching-claude-my-dashboard-style-with-one-reusable-skill/\">Teaching Claude My Dashboard Style With One Reusable Skill</a> appeared first on <a href=\"https://towardsdatascience.com\">Towards Data Science</a>.</p>",
+      "source": "Towards Data Science",
+      "lang": "en",
+      "region": "international",
+      "published_at": "2026-12-26T20:09:00+09:00",
+      "score": 5,
+      "category": "데이터분석+AI",
+      "summary_ko": "클로드를 활용하여 대시보드 디자인을 일관되게 설정하는 방법을 제시.",
+      "reason": "실무에서 즉시 활용할 수 있는 AI 기반 데이터 분석 자동화 방법으로 유용함."
+    }
+  ]
+}
