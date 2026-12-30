@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T11:27:45.026853+09:00",
+  "count": 1,
+  "articles": [
+    {
+      "title": "What Is PixelRAG and How Does It Work?",
+      "link": "https://www.analyticsvidhya.com/blog/2026/12/understanding-pixelrag-retrieval-augmented-generation/",
+      "summary_raw": "<p>PixelRAG is a retrieval-augmented generation (RAG) system that retrieves webpage screenshots and uses vision-language models to answer questions while preserving visual details such as colours, layouts, table positions and chart patterns. Unlike text-based retrieval, it captures visual context that can be essential to understanding information and verifying answers. In this article, we’ll explore how PixelRAG [&#8230;]</p>\n<p>The post <a href=\"https://www.analyticsvidhya.com/blog/2026/12/unde",
+      "source": "Analytics Vidhya",
+      "lang": "en",
+      "region": "international",
+      "published_at": "2026-12-29T21:57:25+09:00",
+      "score": 5,
+      "category": "RAG 응용",
+      "summary_ko": "PixelRAG는 웹 스크린샷을 사용하여 시각적 맥락과 함께 질문에 답하는 시스템으로, 데이터 분석 시 시각 정보를 활용할 수 있는 방법을 제시한다.",
+      "reason": "데이터 분석에 조합할 수 있는 실질적인 AI 활용 사례."
+    }
+  ]
+}
