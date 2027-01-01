@@ -1,0 +1,20 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T11:29:20.107289+09:00",
+  "count": 1,
+  "articles": [
+    {
+      "title": "The Prompt Engineering Toolkit Every Data Scientist Needs in 2026",
+      "link": "https://www.kdnuggets.com/the-prompt-engineering-toolkit-every-data-scientist-needs-in-2026",
+      "summary_raw": "From zero-shot basics to production-grade techniques, here’s how to get consistent, reliable results from large language models in your data science work.",
+      "source": "KDnuggets",
+      "lang": "en",
+      "region": "international",
+      "published_at": "2026-12-30T22:00:00+09:00",
+      "score": 4,
+      "category": "AI도구활용",
+      "summary_ko": "프롬프트 엔지니어링 기술을 통해 데이터 과학 작업에서 LLM을 효과적으로 활용하는 방법을 다룸.",
+      "reason": "데이터 분석가가 AI를 직접 활용할 수 있는 구체적인 방법 제시"
+    }
+  ]
+}
